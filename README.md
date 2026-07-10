@@ -18,15 +18,17 @@ The source tree expects `BigDict` and `toolkit` to be adjacent directories becau
 ## Usage
 
 ```sh
-bigdict.exe [--deep] [--show] [--backup] [--verbose] [--clean] [--base PATH] [--length RANGE]
-bigdict.exe [--deep] [--show] [--backup] [--verbose] [--clean] [--base PATH] [--length RANGE] --insert "word or phrase"
-bigdict.exe [--deep] [--show] [--backup] [--verbose] [--clean] [--base PATH] [--length RANGE] --load words.txt
-bigdict.exe [--deep] [--show] [--backup] [--verbose] [--clean] [--base PATH] [--length RANGE] --trim "word or phrase"
-bigdict.exe [--deep] [--show] [--backup] [--verbose] [--clean] [--base PATH] [--length RANGE] insert "word or phrase"
-bigdict.exe [--deep] [--show] [--backup] [--verbose] [--clean] [--base PATH] [--length RANGE] load words.txt
-bigdict.exe [--deep] [--show] [--backup] [--verbose] [--clean] [--base PATH] [--length RANGE] trim "word or phrase"
+bigdict.exe [options]
+bigdict.exe [options] --insert "word or phrase"
+bigdict.exe [options] --load words.txt
+bigdict.exe [options] --trim "word or phrase"
+bigdict.exe [options] insert "word or phrase"
+bigdict.exe [options] load words.txt
+bigdict.exe [options] trim "word or phrase"
 bigdict.exe --version
 ```
+
+`[options]` can include any combination of the switches below.
 
 - `--deep` — additionally recursively scans `%APPDATA%` and `%LOCALAPPDATA%` for known dictionary filenames and safe config patterns, beyond the deterministic known paths used by default.
 - `--show` — runs discovery, reading, and merging as normal, but does not back up, write, or otherwise modify any file. Lists eligible writable targets.
